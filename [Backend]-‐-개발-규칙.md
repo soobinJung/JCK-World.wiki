@@ -45,7 +45,7 @@ Repository 계층은 데이터의 영속성 관리를 담당하며, Service 계�
 
 <br>
 
-## 건너뛰기 금지 규칙
+## 객체 간의 의존성 건너뛰기 금지 규칙
 ![image](https://github.com/soobinJung/JCK-World/assets/66097044/18c6fc5a-808f-4d76-a14d-673e66cc0cc9)
 - 파란 화살표 : 참조 가능
 - 빨간 화살표 : 참조 불가능 
