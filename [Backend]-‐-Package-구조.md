@@ -50,6 +50,7 @@ com.jck.world
 #### Service
 서비스 클래스명은 Service로 끝나야 합니다.
 수행하는 비즈니스 로직의 영역을 나타내는 이름을 사용합니다. 
+
 예 : ExaminationService, QuestionService
 
 #### Repository
