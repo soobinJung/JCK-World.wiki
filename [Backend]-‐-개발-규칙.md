@@ -43,6 +43,10 @@ Service 계층은 Repository 계층을 참조하여 데이터에 접근하고 �
 Repository 계층은 데이터의 영속성 관리를 담당하며, Service 계층을 참조해서는 안 됩니다. Repository는 데이터 접근 로직을 캡슐화하고, Service 계층으로부터 독립적이어야 합니다.
 
 ## 건너뛰기 금지 규칙
+![image](https://github.com/soobinJung/JCK-World/assets/66097044/18c6fc5a-808f-4d76-a14d-673e66cc0cc9)
+- 파란 화살표 : 참조 가능
+- 빨간 화살표 : 참조 불가능 
+
 Controller 계층은 Repository 계층을 건너뛰어 직접 참조할 수 없습니다. 모든 데이터 접근은 Service 계층을 통해야 하며, 이는 Controller와 Repository 사이의 간접 계층으로 작용합니다.
 이러한 참조 규칙은 코드의 재사용성을 높이고, 유지보수를 용이하게 하며, 각 계층의 테스트 가능성을 향상시킵니다.
 
