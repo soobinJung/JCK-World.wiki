@@ -57,7 +57,9 @@ com.jck.world
 
 
 <br>
+
 ## 요청 / 응답 객체 관리 규칙
+
 <br>
 
 ![image](https://github.com/soobinJung/JCK-World/assets/66097044/b31c381e-542b-432d-8776-e9a1ed98ccbb)
