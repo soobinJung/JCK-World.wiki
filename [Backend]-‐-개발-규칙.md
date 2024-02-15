@@ -51,7 +51,9 @@ Controller 계층은 Repository 계층을 건너뛰어 직접 참조할 수 없�
 이러한 참조 규칙은 코드의 재사용성을 높이고, 유지보수를 용이하게 하며, 각 계층의 테스트 가능성을 향상시킵니다.
 
 
+![image](https://github.com/soobinJung/JCK-World/assets/66097044/b31c381e-542b-432d-8776-e9a1ed98ccbb)
 
+controller 패키지 하위에 존재하는 Response, Request 객체는 Controller 에서만 생성합니다.
 
 
 # 클래스명 명명 규칙
